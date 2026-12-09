@@ -1,0 +1,38 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="65" height="66.8933" viewBox="0 0 65 66.8933" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 41">
+<ellipse id="Ellipse 20" cx="32.5" cy="33.4467" rx="32.5" ry="33.4466" fill="#DBF3F0"/>
+<g id="Group 3">
+<line id="Line 15" x1="17" y1="22.375" x2="47.2148" y2="22.375" stroke-width="2" stroke="#157E80"/>
+<line id="Line 17" x1="17" y1="42.5" x2="47.2148" y2="42.5" stroke-width="2" stroke="#157E80"/>
+<line id="Line 16" x1="17" y1="32.875" x2="47.2148" y2="32.875" stroke-width="2" stroke="#157E80"/>
+<g id="Ellipse 10">
+<ellipse cx="31.6631" cy="22.9375" rx="3.99902" ry="3.9375" fill="#FFFBFB"/>
+<mask id="stroke0_0_108" fill="white">
+<path d="M35.6621 22.9375C35.6621 25.1121 33.8717 26.875 31.6631 26.875C29.4545 26.875 27.6641 25.1121 27.6641 22.9375C27.6641 20.7629 29.4545 19 31.6631 19C33.8717 19 35.6621 20.7629 35.6621 22.9375Z"/>
+</mask>
+<ellipse cx="31.6631" cy="22.9375" rx="3.99902" ry="3.9375" stroke-width="4" stroke="#157E80" mask="url(#stroke0_0_108)"/>
+</g>
+<g id="Ellipse 13">
+<ellipse cx="31.6631" cy="43.0625" rx="3.99902" ry="3.9375" fill="#FFFBFB"/>
+<mask id="stroke1_0_108" fill="white">
+<path d="M35.6621 43.0625C35.6621 45.2371 33.8717 47 31.6631 47C29.4545 47 27.6641 45.2371 27.6641 43.0625C27.6641 40.8879 29.4545 39.125 31.6631 39.125C33.8717 39.125 35.6621 40.8879 35.6621 43.0625Z"/>
+</mask>
+<ellipse cx="31.6631" cy="43.0625" rx="3.99902" ry="3.9375" stroke-width="4" stroke="#157E80" mask="url(#stroke1_0_108)"/>
+</g>
+<g id="Ellipse 11">
+<ellipse cx="23.665" cy="32.5625" rx="3.99902" ry="3.9375" fill="#FFFBFB"/>
+<mask id="stroke2_0_108" fill="white">
+<path d="M27.6641 32.5625C27.6641 34.7371 25.8736 36.5 23.665 36.5C21.4564 36.5 19.666 34.7371 19.666 32.5625C19.666 30.3879 21.4564 28.625 23.665 28.625C25.8736 28.625 27.6641 30.3879 27.6641 32.5625Z"/>
+</mask>
+<ellipse cx="23.665" cy="32.5625" rx="3.99902" ry="3.9375" stroke-width="4" stroke="#157E80" mask="url(#stroke2_0_108)"/>
+</g>
+<g id="Ellipse 12">
+<ellipse cx="40.5498" cy="32.5625" rx="3.99902" ry="3.9375" fill="#FFFBFB"/>
+<mask id="stroke3_0_108" fill="white">
+<path d="M44.5488 32.5625C44.5488 34.7371 42.7584 36.5 40.5498 36.5C38.3412 36.5 36.5508 34.7371 36.5508 32.5625C36.5508 30.3879 38.3412 28.625 40.5498 28.625C42.7584 28.625 44.5488 30.3879 44.5488 32.5625Z"/>
+</mask>
+<ellipse cx="40.5498" cy="32.5625" rx="3.99902" ry="3.9375" stroke-width="4" stroke="#157E80" mask="url(#stroke3_0_108)"/>
+</g>
+</g>
+</g>
+</svg>
