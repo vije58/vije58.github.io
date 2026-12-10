@@ -591,22 +591,18 @@ section[id] {
 
 .tile-painting {
     background-color: #278a7f;
-    background-image: url("tile-painting.jpg");
 }
 
 .tile-installation {
     background-color: #877562;
-    background-image: url("tile-installation.jpg");
 }
 
 .tile-interactive {
     background-color: #4e1c0a;
-    background-image: url("tile-interactive.jpg");
 }
 
 .tile-paper {
     background-color: #a7a19b;
-    background-image: url("tile-paper.jpg");
 }
 
 .tile-label {
@@ -949,7 +945,7 @@ section[id] {
 
     border-radius: 20px;
 
-    background: #d9d9d9 url("bio-photo.jpg") center / cover no-repeat;
+    background: #d9d9d9;
 }
 
 .bio-copy {
