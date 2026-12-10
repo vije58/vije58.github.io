@@ -872,9 +872,9 @@ section[id] {
     background-size: cover;
 }
 
-.ux-img-1 { background-image: url("ux-card-1.jpg"); }
-.ux-img-2 { background-image: url("ux-card-2.jpg"); }
-.ux-img-3 { background-image: url("ux-card-3.jpg"); }
+.ux-img-1 { background-image: url("uxui-images/triplan/hero-laptop.png"); }
+.ux-img-2 { background-image: url("uxui-images/brolina/hero.png"); }
+.ux-img-3 { background-image: url("uxui-images/readercity/hero.png"); background-position: center 22%; }
 
 .ux-card-label {
     position: absolute;
