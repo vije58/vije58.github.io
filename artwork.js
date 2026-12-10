@@ -157,3 +157,23 @@
     if (e.key === "ArrowRight") step(1);
   });
 })();
+
+/* Painting gallery: arrow buttons scroll the single row */
+(function () {
+  var row = document.querySelector(".is-painting .g-rows");
+  if (!row) return;
+  var prev = document.querySelector(".g-scroll-prev");
+  var next = document.querySelector(".g-scroll-next");
+  function update() {
+    var max = row.scrollWidth - row.clientWidth - 2;
+    prev.disabled = row.scrollLeft <= 2;
+    next.disabled = row.scrollLeft >= max;
+  }
+  function go(d) { row.scrollBy({ left: d * row.clientWidth * 0.8, behavior: "smooth" }); }
+  prev.addEventListener("click", function () { go(-1); });
+  next.addEventListener("click", function () { go(1); });
+  row.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  row.querySelectorAll("img").forEach(function (img) { img.addEventListener("load", update); });
+  update();
+})();

@@ -1108,3 +1108,115 @@
         right: calc(50% - 62px);
     }
 }
+
+
+/* =========================================================
+   PAINTING GALLERY: one row that scrolls sideways
+   ========================================================= */
+
+.g-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.g-nav {
+    display: none;
+    gap: 12px;
+}
+
+.is-painting .g-nav {
+    display: flex;
+}
+
+.g-scroll {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    padding: 0;
+
+    border: 1.5px solid var(--title);
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: var(--title);
+
+    cursor: pointer;
+
+    transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.g-scroll svg {
+    width: 22px;
+    height: 22px;
+}
+
+.g-scroll-prev svg {
+    transform: rotate(180deg);
+}
+
+.g-scroll:hover:not(:disabled) {
+    background: var(--title);
+    color: #ffffff;
+}
+
+.g-scroll:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.is-painting .g-rows {
+    flex-direction: row;
+    gap: 24px;
+
+    padding-bottom: 14px;
+
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-behavior: smooth;
+    scrollbar-color: var(--frame) transparent;
+}
+
+.is-painting .g-row {
+    display: contents;
+}
+
+.is-painting .g-item,
+.is-painting .g-one .g-item {
+    flex: none;
+
+    width: auto;
+    height: 440px;
+    max-height: none;
+
+    scroll-snap-align: start;
+}
+
+.is-painting .g-item img {
+    width: auto;
+    height: 100%;
+}
+
+@media (max-width: 1100px) {
+    .is-painting .g-item,
+    .is-painting .g-one .g-item {
+        height: 340px;
+    }
+}
+
+@media (max-width: 700px) {
+    .is-painting .g-item,
+    .is-painting .g-one .g-item {
+        height: 260px;
+    }
+
+    .g-scroll {
+        width: 40px;
+        height: 40px;
+    }
+}
