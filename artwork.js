@@ -41,7 +41,7 @@
     tabs.forEach(function (t) { names.push(t.dataset.tab); });
 
     var showTab = function (name) {
-      if (names.indexOf(name) < 0) name = "painting";
+      if (names.indexOf(name) < 0) name = "installation";
       tabs.forEach(function (t) {
         var on = t.dataset.tab === name;
         t.classList.toggle("is-active", on);
