@@ -455,9 +455,11 @@ section[id] {
     max-width: 465px;
     height: 440px;
 
-    margin-bottom: 3px;
+    display: block;
+    margin-bottom: 0;
 
     object-fit: cover;
+    object-position: center bottom;
 }
 
 /* soft ripple ring around the two hero buttons */
