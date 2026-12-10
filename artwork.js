@@ -158,9 +158,9 @@
   });
 })();
 
-/* Painting gallery: arrow buttons scroll the single row */
+/* Painting and installation galleries: arrow buttons scroll the single row */
 (function () {
-  var row = document.querySelector(".is-painting .g-rows");
+  var row = document.querySelector(".is-painting .g-rows, .is-installation .g-rows");
   if (!row) return;
   var prev = document.querySelector(".g-scroll-prev");
   var next = document.querySelector(".g-scroll-next");

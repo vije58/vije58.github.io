@@ -1111,7 +1111,7 @@
 
 
 /* =========================================================
-   PAINTING GALLERY: one row that scrolls sideways
+   PAINTING + INSTALLATION GALLERY: one row that scrolls sideways
    ========================================================= */
 
 .g-head {
@@ -1126,7 +1126,7 @@
     gap: 12px;
 }
 
-.is-painting .g-nav {
+:is(.is-painting, .is-installation) .g-nav {
     display: flex;
 }
 
@@ -1169,7 +1169,7 @@
     cursor: default;
 }
 
-.is-painting .g-rows {
+:is(.is-painting, .is-installation) .g-rows {
     flex-direction: row;
     gap: 24px;
 
@@ -1182,12 +1182,12 @@
     scrollbar-color: var(--frame) transparent;
 }
 
-.is-painting .g-row {
+:is(.is-painting, .is-installation) .g-row {
     display: contents;
 }
 
-.is-painting .g-item,
-.is-painting .g-one .g-item {
+:is(.is-painting, .is-installation) .g-item,
+:is(.is-painting, .is-installation) .g-one .g-item {
     flex: none;
 
     width: auto;
@@ -1197,21 +1197,21 @@
     scroll-snap-align: start;
 }
 
-.is-painting .g-item img {
+:is(.is-painting, .is-installation) .g-item img {
     width: auto;
     height: 100%;
 }
 
 @media (max-width: 1100px) {
-    .is-painting .g-item,
-    .is-painting .g-one .g-item {
+    :is(.is-painting, .is-installation) .g-item,
+    :is(.is-painting, .is-installation) .g-one .g-item {
         height: 340px;
     }
 }
 
 @media (max-width: 700px) {
-    .is-painting .g-item,
-    .is-painting .g-one .g-item {
+    :is(.is-painting, .is-installation) .g-item,
+    :is(.is-painting, .is-installation) .g-one .g-item {
         height: 260px;
     }
 
