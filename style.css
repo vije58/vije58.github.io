@@ -1105,6 +1105,8 @@ section[id] {
 
 .cv {
     padding: 20.5px 0 35px;
+
+    background: #f7ecdf url("cv-bg.jpg") right center / cover no-repeat;
 }
 
 .cv .h2 {
@@ -1562,6 +1564,14 @@ section[id] {
         position: static;
 
         margin-top: 28px;
+    }
+
+    /* cv: keep the painted papers in view on narrow screens */
+    .cv {
+        background-image:
+            linear-gradient(90deg, rgba(247, 236, 223, 0.92) 0%, rgba(247, 236, 223, 0.75) 55%, rgba(247, 236, 223, 0.1) 100%),
+            url("cv-bg.jpg");
+        background-position: center, 72% center;
     }
 
     /* about */
