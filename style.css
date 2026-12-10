@@ -1106,7 +1106,7 @@ section[id] {
 .cv {
     padding: 20.5px 0 35px;
 
-    background: #f7ecdf url("cv-bg.jpg?v=2") right center / cover no-repeat;
+    background: #f7e6dc url("cv-bg.jpg?v=2") right center / auto 100% no-repeat;
 }
 
 .cv .h2 {
