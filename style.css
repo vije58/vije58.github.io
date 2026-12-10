@@ -597,12 +597,49 @@ section[id] {
     background-color: #877562;
 }
 
-.tile-interactive {
+.tile-paper {
     background-color: #4e1c0a;
 }
 
-.tile-paper {
+.tile-social {
     background-color: #a7a19b;
+}
+
+.tile {
+    position: relative;
+    isolation: isolate;
+}
+
+.tile-slides {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.tile-slides img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+}
+
+.tile-slides img.is-on {
+    opacity: 1;
+}
+
+.tile-slides::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.15) 55%, rgba(0, 0, 0, 0) 100%);
+}
+
+.tile:hover .tile-slides img.is-on {
+    transform: scale(1.04);
+    transition: opacity 1.2s ease, transform 0.6s ease;
 }
 
 .tile-label {
