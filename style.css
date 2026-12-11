@@ -1076,7 +1076,7 @@ section[id] {
     display: flex;
     flex-direction: column;
 
-    height: 344px;
+    min-height: 344px;
 }
 
 .bio-copy .h2 {
@@ -1094,8 +1094,17 @@ section[id] {
     text-align: justify;
 }
 
-.bio-copy .btn {
+.bio-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
     margin-top: auto;
+    padding-top: 16px;
+}
+
+.btn-dl {
+    justify-content: center;
 }
 
 
@@ -1589,8 +1598,8 @@ section[id] {
         height: auto;
     }
 
-    .bio-copy .btn {
-        margin-top: 28px;
+    .bio-actions {
+        margin-top: 12px;
     }
 
     /* cv */
