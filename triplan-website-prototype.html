@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TriPlan Website Prototype | Vajihe Zamaniderkani</title>
+  <meta name="description" content="Clickable prototype of the TriPlan AI travel planning website.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(to right, #fdfefe, #e3f3f3 81%, #ddf1f1);
+      font-family: "DM Sans", sans-serif; color: #2b4a4a; overflow: hidden;
+    }
+    .pp-back { position: fixed; top: 20px; left: 24px; color: #1d5c5c; font-weight: 500; text-decoration: none; }
+    .pp-back:hover { text-decoration: underline; }
+    .mon { display: flex; flex-direction: column; align-items: center; }
+    .mon-body {
+      padding: calc(var(--w) * .018) calc(var(--w) * .018) calc(var(--w) * .05);
+      border-radius: calc(var(--w) * .022);
+      background: linear-gradient(#2c2d31, #1b1c1f);
+      box-shadow: 0 24px 50px rgba(20, 40, 50, .25);
+      position: relative;
+    }
+    .mon-body::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--w) * .035);
+      border-radius: 0 0 calc(var(--w) * .022) calc(var(--w) * .022);
+      background: linear-gradient(#d9dbde, #b9bcc1);
+    }
+    .mon-screen { width: var(--w); height: calc(var(--w) * .5625); overflow: hidden; background: #fff; position: relative; }
+    .mon-screen iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .mon-neck { width: calc(var(--w) * .16); height: calc(var(--w) * .11); background: linear-gradient(90deg, #a9acb1, #e4e6e8 50%, #a9acb1); clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%); }
+    .mon-foot { width: calc(var(--w) * .3); height: calc(var(--w) * .018); border-radius: 50%; background: linear-gradient(#e6e8ea, #b4b7bc); }
+    .pp-note { margin: 16px 0 0; font-size: 15px; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <a class="pp-back" href="uxui-triplan.html">&larr; Back to TriPlan</a>
+  <div class="mon">
+    <div class="mon-body">
+      <div class="mon-screen">
+        <iframe src="https://embed.figma.com/proto/XgjaQGCRvqbDAPOxVf1MaG/TriPlan?page-id=1%3A13684&amp;node-id=1-19789&amp;starting-point-node-id=1%3A19789&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;hide-ui=1&amp;hotspot-hints=0&amp;footer=false&amp;bg-color=ffffff&amp;embed-host=share" title="TriPlan website clickable prototype" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="mon-neck"></div>
+    <div class="mon-foot"></div>
+  </div>
+  <p class="pp-note">Click “Start AI Trip Planner” and scroll inside the screen</p>
+  <script>
+    function fit() {
+      var w = Math.min(innerWidth - 60, (innerHeight - 140) / (.5625 + .086 + .13), 1300);
+      document.documentElement.style.setProperty('--w', Math.round(w) + 'px');
+    }
+    fit(); addEventListener('resize', fit);
+  </script>
+</body>
+</html>

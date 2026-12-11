@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TriPlan App Prototype | Vajihe Zamaniderkani</title>
+  <meta name="description" content="Clickable prototype of the TriPlan AI travel planning mobile app.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="uxui-case.css?v=3">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+      background: linear-gradient(to right, #fdfefe, #e3f3f3 81%, #ddf1f1);
+      font-family: "DM Sans", sans-serif; color: #2b4a4a; overflow: hidden;
+    }
+    .pp-back { position: fixed; top: 20px; left: 24px; color: #1d5c5c; font-weight: 500; text-decoration: none; }
+    .pp-back:hover { text-decoration: underline; }
+    .pp-phone { zoom: var(--z, 1); }
+    .pp-phone .cs-proto { margin: 0; }
+    .pp-note { margin: 0; font-size: 15px; font-weight: 500; }
+  </style>
+</head>
+<body>
+  <a class="pp-back" href="uxui-triplan.html">&larr; Back to TriPlan</a>
+  <div class="pp-phone">
+    <div class="cs-proto">
+      <iframe src="https://embed.figma.com/proto/XgjaQGCRvqbDAPOxVf1MaG/TriPlan?page-id=10%3A834&amp;node-id=10-835&amp;starting-point-node-id=10%3A835&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1&amp;hotspot-hints=0&amp;footer=false&amp;bg-color=ffffff&amp;embed-host=share" title="TriPlan app clickable prototype" allowfullscreen></iframe>
+    </div>
+  </div>
+  <p class="pp-note">Watch the intro, then tap to sign up and explore</p>
+  <script>
+    function fit() {
+      var z = Math.min((innerHeight - 110) / 646, (innerWidth - 32) / 320, 1.45);
+      document.documentElement.style.setProperty('--z', Math.max(z, .5).toFixed(3));
+    }
+    fit(); addEventListener('resize', fit);
+  </script>
+</body>
+</html>
