@@ -75,6 +75,8 @@
       .ab-quote p { font-size: 24px; }
     }
   </style>
+  <link rel="stylesheet" href="motion.css?v=1">
+  <script>if(window.matchMedia&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window)document.documentElement.classList.add("mo")</script>
 </head>
 <body>
 
@@ -117,7 +119,7 @@
       <div class="ab-journey">
         <h2 class="ab-h2" id="journey">My Journey into Design</h2>
       </div>
-      <ol class="ab-timeline">
+      <ol class="ab-timeline mo-hide">
         <li><span class="ab-year">1996</span><span class="ab-dot" aria-hidden="true"></span><span class="ab-what">Graphic design studies</span></li>
         <li><span class="ab-year">2006</span><span class="ab-dot" aria-hidden="true"></span><span class="ab-what">BA in Painting</span></li>
         <li><span class="ab-year">2008</span><span class="ab-dot" aria-hidden="true"></span><span class="ab-what">Art director &amp; graphic designer</span></li>
@@ -264,5 +266,6 @@
   document.addEventListener("click", function (e) { if (!e.target.closest(".site-header")) setMenu(false); });
 })();
 </script>
+<script src="motion.js?v=1" defer></script>
 </body>
 </html>
